@@ -1,0 +1,22 @@
+{
+  "name": "example-bot",
+  "version": "1.0.0",
+  "description": "Base simples para bots com @ezzi/base",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "discord",
+    "ezzi",
+    "bot"
+  ],
+  "author": "dorpews",
+  "license": "MIT",
+  "dependencies": {
+    "@ezzi/base": "^2.0.1",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10"
+  }
+}

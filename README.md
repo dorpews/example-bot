@@ -1,44 +1,45 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=808080&height=120&section=header"/>
 
-# Base Discord.js V14
+# Base @ezzi/base
 
 ![Stars](https://img.shields.io/github/stars/dorpews/example-bot?style=social)
 ![Forks](https://img.shields.io/github/forks/dorpews/example-bot)
 ![License](https://img.shields.io/github/license/dorpews/example-bot)
 
-Este repositório é uma base simples para desenvolvimento de bots no Discord, criada para quem quer começar e precisa de uma estrutura inicial.
+Este repositório é uma base simples para desenvolvimento de bots no Discord com [@ezzi/base](https://www.npmjs.com/package/@ezzi/base), criada para quem quer começar e precisa de uma estrutura inicial.
 
 O projeto já traz configurações essenciais e exemplos básicos. Sinta-se livre para usar e adaptar como quiser.
 
----
-
-## Branches
-
-Cada branch traz a mesma base usando uma biblioteca diferente:
-
-| Branch | Biblioteca |
-| --- | --- |
-| [`discord.js`](../../tree/discord.js) | Discord.js v14 puro |
-| [`seyfert`](../../tree/seyfert) | Seyfert v5 |
-| [`ezzi`](../../tree/ezzi) | @ezzi/base v2 |
+> Esta é a branch **ezzi**. Também existem as branches `discord.js` e `seyfert`.
 
 ---
 
 ## Como usar
 
-1. Clone o repositório escolhendo a branch:
+1. Clone o repositório:
    ```bash
-   git clone -b discord.js https://github.com/dorpews/example-bot.git
+   git clone -b ezzi https://github.com/dorpews/example-bot.git
    ```
 2. Instale as dependências:
    ```bash
    npm install
    ```
-3. Configure o arquivo `.env` com o token do bot e o id da sua conta.
-4. Inicie o bot:
+3. Configure o arquivo `.env` com o token do bot, o id da sua conta e o prefixo.
+4. Ative o **Message Content Intent** no Discord Developer Portal (necessário para os comandos por prefixo).
+5. Inicie o bot:
    ```bash
    npm run start
    ```
+
+### Comandos
+
+Os comandos funcionam como slash command e também por prefixo.
+
+| Comando | Descrição |
+| --- | --- |
+| `/ping` ou `!ping` | Mostra a latência do bot |
+| `/eval code:<código>` ou `!eval <código>` | Executa código JavaScript (proprietário) |
+| `/reload [name]` ou `!reload [comando]` | Recarrega um comando ou todos (proprietário) |
 
 ---
 
@@ -47,8 +48,10 @@ Cada branch traz a mesma base usando uma biblioteca diferente:
 ```
 example-bot/
 ├── src/
+│   ├── index.js
 │   ├── core/
-│   │   └── index.js
+│   │   ├── app.js
+│   │   └── creators.js
 │   └── commands/
 │       ├── utily/
 │       │   └── ping.js
