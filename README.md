@@ -6,27 +6,17 @@
 ![Forks](https://img.shields.io/github/forks/dorpews/example-bot)
 ![License](https://img.shields.io/github/license/dorpews/example-bot)
 
-Este repositório é uma base simples para desenvolvimento de bots no Discord, criada para quem quer começar e precisa de uma estrutura inicial.
+Este repositório é uma base simples para desenvolvimento de bots no Discord.js v14, criada para quem quer começar e precisa de uma estrutura inicial.
 
 O projeto já traz configurações essenciais e exemplos básicos. Sinta-se livre para usar e adaptar como quiser.
 
----
-
-## Branches
-
-Cada branch traz a mesma base usando uma biblioteca diferente:
-
-| Branch | Biblioteca |
-| --- | --- |
-| [`discord.js`](../../tree/discord.js) | Discord.js v14 puro |
-| [`seyfert`](../../tree/seyfert) | Seyfert v5 |
-| [`ezzi`](../../tree/ezzi) | @ezzi/base v2 |
+> Esta é a branch **discord.js**. Também existem as branches `seyfert` e `ezzi`.
 
 ---
 
 ## Como usar
 
-1. Clone o repositório escolhendo a branch:
+1. Clone o repositório:
    ```bash
    git clone -b discord.js https://github.com/dorpews/example-bot.git
    ```
@@ -34,11 +24,21 @@ Cada branch traz a mesma base usando uma biblioteca diferente:
    ```bash
    npm install
    ```
-3. Configure o arquivo `.env` com o token do bot e o id da sua conta.
+3. Configure o arquivo `.env` com o token do bot, o id da sua conta e o prefixo.  
+   O prefixo também pode ser alterado em `src/core/index.js`.
+
 4. Inicie o bot:
    ```bash
    npm run start
    ```
+
+### Comandos
+
+| Comando | Descrição |
+| --- | --- |
+| `!ping` | Mostra a latência do bot |
+| `!eval <código>` | Executa código JavaScript (proprietário) |
+| `!reload` | Recarrega os comandos (proprietário) |
 
 ---
 
